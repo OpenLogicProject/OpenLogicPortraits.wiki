@@ -4,7 +4,7 @@ In order to make a portrait of a logician available openly online, three things 
 2. Get the rights holder to assign the image to the public domain, or to agree to license it under an open license.
 3. Make the image available online.
 
-# Obtaining High-Quality Images
+## Obtaining High-Quality Images
 
 Possibilities for obtaining high-quality images:
 
@@ -15,7 +15,7 @@ Possibilities for obtaining high-quality images:
   * Biographers
   * Students
 
-# Requesting Assignment of Rights
+## Requesting Assignment of Rights
 
 In order to legally be able to make the portrait available online, the rights holder has to agree to it. They may
 
@@ -26,7 +26,7 @@ Assigning a work to the public domain is actually difficult to do, but rights ho
 
 Licensing the image under a Creative Contents license allows rights holders to reserve some rights and put some restrictions on the use of the images (e.g., users must credit rights hodler, may not use for commercial purposes), but relieves potential users of having to request permission every time the image is used.
 
-# Making Images Availabe
+## Making Images Availabe
 
 Once rights are obtained, the image itself may be uploaded to a website or service with the respective license noted.  We recommend making images availabe on [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page). 
 
