@@ -32,3 +32,4 @@ Once rights are obtained, the image itself may be uploaded to a website or servi
 
 * [Instructions](https://commons.wikimedia.org/wiki/Commons:First_steps) for contributing images to Wikimedia Commons
 * [Permission requirements](https://commons.wikimedia.org/wiki/Commons:OTRS) for uploading to Wikimedia Commons
+* [Information on file types](http://commons.wikimedia.org/wiki/Commons:File_types), with the upshot: for Wikimedia Commons upload of scanned photographs, PNG is the preferred format.
