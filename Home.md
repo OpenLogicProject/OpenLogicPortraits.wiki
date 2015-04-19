@@ -22,9 +22,9 @@ In order to legally be able to make the portrait available online, the rights ho
 * assign the image to the public domain, or
 * license the image under an open (Creative Commons) license.
 
-Assigning a work to the public domain is actually difficult to do, but rights holders can essentially assign it to the public domain by waiving all rights in all jurisdictions. Creative Commons provides a CC0 tool for this purpose: [http://creativecommons.org/about/cc0](http://creativecommons.org/about/cc0)
+Depending on the jurisdiction, putting a work into the public domain may actually be difficult to do. However, rights holders can assign it to the public domain for all intents and puroposes by /waiving all rights in all jurisdictions/. Creative Commons provides a CC0 tool for this purpose: [http://creativecommons.org/about/cc0](http://creativecommons.org/about/cc0)
 
-Licensing the image under a Creative Contents license allows rights holders to reserve some rights and put some restrictions on the use of the images (e.g., users must credit rights hodler, may not use for commercial purposes), but relieves potential users of having to request permission every time the image is used.
+Licensing the image under a Creative Contents license allows rights holders to reserve some rights and put some restrictions on the use of the images (e.g., users must credit rights holder, may not use it for commercial purposes, must share any derivative works under the same license). It relieves potential users of having to request permission every time the image is used (and the rights holder of having to deal with requests).  It also clarifies what conditions a user must satisfy and how credit is to be given.
 
 ## Making Images Availabe
 
