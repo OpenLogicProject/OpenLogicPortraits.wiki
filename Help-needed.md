@@ -2,4 +2,5 @@ There seem to either be no digital images of these logicians on the internet, or
 
 * [[Ackermann, Wilhelm]]
 * [[Fitch, Fredric]]
+* [[Horn, Alfred]]
 * [[Lindström, Per]]
